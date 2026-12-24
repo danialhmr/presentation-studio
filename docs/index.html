@@ -7,15 +7,34 @@
 .orbit{direction:ltr;position:relative;isolation:isolate}.instrument{position:relative;width:90%;margin:auto;aspect-ratio:1;background:radial-gradient(#37324266,transparent 68%);display:grid;place-items:center}.instrument:before,.instrument:after{content:'';position:absolute;inset:4%;border:1px solid #3b3b47;border-radius:50%}.instrument:after{inset:0;background:repeating-conic-gradient(#727078 0 .22deg,transparent .23deg 5deg);mask:radial-gradient(circle,transparent 68%,black 68.1%,black 70.6%,transparent 70.7%);border:0}.instrument canvas{width:80%;border-radius:50%;box-shadow:0 0 68px #ffc68c10;background:url(slide-1.jpg) 5% 75% / 220% auto}.spark{position:absolute;left:14%;top:19%;font-size:35px;color:var(--gold);z-index:2}.instrument small{position:absolute;bottom:10%;right:3%;background:var(--ink);color:var(--gold);padding:8px;font:14px monospace;z-index:2}.dial{margin:18px auto 0;width:86%;display:flex;align-items:center;gap:14px}input{accent-color:var(--gold);width:100%;cursor:ew-resize}.hint{text-align:center;font:14px Tahoma;color:var(--sub);margin-top:14px}.exhibit{grid-template-columns:.75fr 1.25fr;gap:50px}.frame{padding:7px;background:#222737;border-radius:13px;box-shadow:0 24px 65px #0006}.frame img{display:block;width:100%;border-radius:7px;aspect-ratio:16/9}.controls{margin-top:18px;direction:ltr}.controls button{border:1px solid #424659;border-radius:50%;width:44px;height:44px;font:22px Arial}.controls button:hover{background:var(--gold);color:var(--ink)}.mini{display:flex;gap:7px;direction:ltr}.mini button{width:22px;height:30px;position:relative;border:0;border-radius:0}.mini button:after{content:'';background:#565974;height:3px;position:absolute;inset:13px 0}.mini button[aria-current=true]:after{background:var(--gold)}.mini button:hover{background:none}.mini button:hover:after{background:white}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:50px;margin-top:32px}.grid article{border-top:1px solid #444659;padding-top:25px}.grid h3{font-size:22px}.grid p,footer{font-size:16px;color:var(--sub)}.code{display:flex;justify-content:space-between;text-align:left;direction:ltr;color:var(--gold);padding:23px;border-radius:12px;background:#191e2c;margin:26px 0;gap:16px;align-items:center}.code code{overflow-wrap:anywhere;font-size:16px}.code button{color:white;border:1px solid #454b60;border-radius:8px;padding:9px 15px}.last p{max-width:74ch}.last code{direction:ltr;unicode-bidi:isolate}footer{padding:40px 0;direction:ltr}footer a{font:14px monospace}html[lang=fa] [lang=en],html[lang=en] [lang=fa]{display:none}
 @media(max-width:830px){.hero,.exhibit,.grid{grid-template-columns:1fr;gap:36px}section{padding:50px 0}.hero{padding-top:50px}h1{font-size:70px}html[lang=en] h1{font-size:clamp(44px,12vw,78px)}.orbit{width:min(500px,100%);margin:auto}.grid{gap:18px}p{font-size:16px}.logo{font-size:15px}.mark{width:21px;height:21px}.links{gap:14px}.lang{padding:6px 9px}.code{padding:14px}.code code{font-size:13px}.controls{gap:7px}.mini{gap:4px}.mini button{width:15px}.exhibit>div{min-width:0}.actions{gap:14px}footer{font-size:12px}nav{height:70px}}
 @media(max-width:440px){.links a{display:none}h1{font-size:58px}.action{padding:13px 18px}.hero{padding-top:32px}.ghost{font-size:14px}}
+
+#usage,#install{scroll-margin-top:12px}
+#usage .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;list-style:none;padding:0;counter-reset:guide;margin:30px 0 36px}
+.steps li{counter-increment:guide;line-height:1.9;color:var(--sub);overflow-wrap:anywhere}
+.steps li:before{content:'0' counter(guide);color:var(--gold);font:15px monospace;display:block;border-top:1px solid #505464;padding:18px 0 8px}
+.steps strong{color:var(--paper);display:block;font-size:19px;margin-bottom:6px}
+.steps a,.last p a{text-decoration:underline;text-underline-offset:4px;color:var(--gold)}
+.choices{display:flex;gap:9px;flex-wrap:wrap}
+.choices button{border:1px solid #545768;border-radius:30px;padding:10px 16px;font-size:15px}
+.choices button[aria-pressed=true]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.choices button:hover{border-color:var(--gold)}
+#usage .code{direction:inherit;text-align:start;gap:22px;margin:16px 0;line-height:1.95}
+#usage #prompt{direction:inherit;font:inherit;overflow-wrap:anywhere;white-space:pre-line}
+#prompt bdi{font:bold 17px monospace}
+#usage #copy{flex-shrink:0;min-width:94px}
+#usage .tip{font-size:15px;margin-bottom:0}
+#copy:hover{background:#313952}
+#install code{overflow-wrap:anywhere}
+@media(max-width:830px){#usage .steps{grid-template-columns:1fr;gap:14px;margin:18px 0 25px}.steps li:before{float:inline-start;margin-inline-end:12px;border:0;padding:10px 0}.steps strong{font-size:18px}.steps li{border-top:1px solid var(--line);padding-top:10px}#usage .code{flex-direction:column;align-items:flex-start;gap:12px}.choices button{font-size:14px;padding:9px 12px}}
 </style></head>
 <body><nav><a href="#" class="logo"><i class="mark"></i>Presentation Studio</a><div class="links"><a href="https://github.com/danialhmr/presentation-studio">GitHub ↗</a><button id="lang" class="lang">English</button></div></nav>
 <main>
 <section class="hero"><div><div class="over">01 &nbsp; / &nbsp; CODEX SKILL</div><h1 lang="fa">استودیوی<br><span>ارائه</span></h1><h1 lang="en">Presentation<br><span>Studio.</span></h1>
 <p lang="fa">از متن اولیه تا اسلایدی که می‌شود با آن تدریس کرد. یک مهارت برای روایت، طراحی فارسی، نمودار و حرکت در پاورپوینت.</p><p lang="en">Turn a source document into a lesson you can present. One Codex skill brings together storytelling, Persian typography, data graphics and PowerPoint motion.</p>
-<div class="actions"><a class="action" href="#install"><span lang="fa">نصب مهارت</span><span lang="en">Install skill</span></a><a class="ghost" href="#luna"><span lang="fa">تماشای نمونهٔ لونا ↓</span><span lang="en">Explore LUNA ↓</span></a></div></div>
+<div class="actions"><a class="action" href="#usage"><span lang="fa">راهنمای استفاده ↓</span><span lang="en">How to use ↓</span></a><a class="ghost" href="#luna"><span lang="fa">نمونهٔ لونا ↓</span><span lang="en">Explore LUNA ↓</span></a></div></div>
 <div class="orbit"><div class="instrument"><canvas id="moon" width="600" height="600" aria-label="Moon phase illustration"></canvas><div class="spark">✦</div><small id="meter"></small></div><div class="dial">●<input id="angle" aria-label="Moon phase / فاز ماه" type="range" min="0" max="360" value="108">●</div><div class="hint"><span lang="fa" dir="rtl">برای تغییر فاز ماه، لغزنده را حرکت بده.</span><span lang="en">Drag to change the Moon’s phase.</span></div></div></section>
 <section class="exhibit" id="luna"><div><div class="over">02 &nbsp; / &nbsp; LUNA</div><h2 lang="fa">چرا ماه تغییر شکل می‌دهد؟</h2><h2 lang="en">Why does the Moon change shape?</h2>
-<p lang="fa">یک درس پنج‌اسلایدی با تصویرسازی اختصاصی. در حالت نمایش پاورپوینت، دو گذار مورف را دنبال کن و در اسلاید آخر، پیش از کلیک برای نمایش پاسخ، یک چرخهٔ کامل را ببین.</p><p lang="en">A five-slide lesson in Persian with original illustrations. Play the PowerPoint to see two Morph transitions. Watch a full cycle on the last slide, then click for the answer.</p>
+<p lang="fa">لونا یک نمونه‌کار آموزشی است که با استودیوی ارائه ساخته شده. این درس پنج اسلاید فارسی با تصویرسازی اختصاصی دارد. در حالت نمایش پاورپوینت، دو گذار مورف را دنبال کن و در اسلاید آخر، پیش از کلیک برای نمایش پاسخ، یک چرخهٔ کامل را ببین.</p><p lang="en">LUNA is a sample deck made with Presentation Studio. It teaches lunar phases in five Persian slides with original illustrations. Play the PowerPoint to see two Morph transitions. Watch a full cycle on the last slide, then click for the answer.</p>
 <a class="action" href="Luna.pptx" download><span lang="fa">دریافت پاورپوینت ↓</span><span lang="en">Download PPTX ↓</span></a></div>
 <div><div class="frame"><img src="slide-1.jpg" id="slide" alt="LUNA 1"></div><div class="controls"><button id="prev" aria-label="Previous / قبلی">←</button><output class="over" id="count" aria-live="polite">01 / 05</output><div class="mini" id="mini"></div><button id="next" aria-label="Next / بعدی">→</button></div></div></section>
 <section><div class="over">03 &nbsp; / &nbsp; WORKFLOW</div><h2 lang="fa">۱۶ مهارت، یک مسیر کاری</h2><h2 lang="en">16 disciplines, one workflow</h2>
@@ -23,9 +42,23 @@
 <article><span class="over">02 / DESIGN</span><h3 lang="fa">طراحی و خوانایی</h3><h3 lang="en">Design and readability</h3><p lang="fa">چیدمان راست‌به‌چپ، قلم فارسی و کنتراست رنگ‌ها را در کنار نمودار و تصویر بررسی کن.</p><p lang="en">Compose RTL slides, check Persian text shaping and test color contrast alongside charts and illustrations.</p></article>
 <article><span class="over">03 / MOTION</span><h3 lang="fa">حرکت و مکث</h3><h3 lang="en">Motion and pauses</h3><p lang="fa">برای هر حرکت هدفی تعریف کن. محل مکث، مسیر حرکت اجزا و زمان نمایش پاسخ را پیش از اجرا ببین.</p><p lang="en">Plan object paths, presenter pauses and click reveals. Check the static version separately.</p></article></div></section>
 <section class="last" id="install"><div class="over">04 &nbsp; / &nbsp; INSTALL</div><h2 lang="fa">شروع در کدکس</h2><h2 lang="en">Start in Codex</h2>
-<p lang="fa">فایل فشرده را باز کن و پوشهٔ <code>presentation-studio</code> را در <code>~/.codex/skills/</code> بگذار. کدکس را دوباره باز کن و همراه با فایل منبع، این درخواست را بفرست.</p><p lang="en">Unzip the skill and place the <code>presentation-studio</code> folder in <code>~/.codex/skills/</code>. Restart Codex, attach a source and try this prompt.</p>
-<div class="code"><code id="prompt"></code><button id="copy">Copy</button></div>
+<p lang="fa">فایل فشرده را باز کن و پوشهٔ <code>presentation-studio</code> را در <code>~/.codex/skills/</code> بگذار. مطمئن شو فایل <code>SKILL.md</code> مستقیماً در همین پوشه است. کدکس را دوباره باز کن و به <a href="#usage">راهنمای استفاده</a> برو.</p><p lang="en">Unzip the skill and place the <code>presentation-studio</code> folder in <code>~/.codex/skills/</code>. Make sure <code>SKILL.md</code> is directly inside that folder. Restart Codex and follow the <a href="#usage">usage guide</a>.</p>
+
 <div class="actions"><a class="action" href="presentation-studio.zip" download><span lang="fa">دانلود مهارت ↓</span><span lang="en">Get the skill ↓</span></a><a class="ghost" href="https://github.com/danialhmr/presentation-studio#requirements"><span lang="fa">پیش‌نیازهای ابزارها ↗</span><span lang="en">Tool requirements ↗</span></a></div></section>
+<section class="last" id="usage">
+<div class="over">05 &nbsp; / &nbsp; HOW TO USE</div>
+<h2 lang="fa">چطور از مهارت استفاده کنم؟</h2><h2 lang="en">How to use the skill</h2>
+<ol class="steps">
+<li><div lang="fa"><strong>مهارت را فراخوانی کن</strong>بعد از <a href="#install">نصب</a>، یک گفت‌وگو در کدکس باز کن. علامت <bdi dir="ltr">$</bdi> را تایپ کن و <code>presentation-studio</code> را انتخاب کن یا متن آمادهٔ پایین را کامل بچسبان.</div><div lang="en"><strong>Invoke the skill</strong>After <a href="#install">installation</a>, open a chat in Codex. Type <code>$</code> and select <code>presentation-studio</code>, or paste a complete prompt below.</div></li>
+<li><div lang="fa"><strong>موضوع یا فایل را بده</strong>گزارش، پاورپوینت یا قالب دلخواهت را پیوست کن. اگر فایل نداری، موضوع، مخاطب، زمان ارائه و تعداد اسلایدها را بنویس.</div><div lang="en"><strong>Give it a starting point</strong>Attach a report, slide deck or template. If you have no file, describe the topic, audience, speaking time and slide count.</div></li>
+<li><div lang="fa"><strong>خروجی را بررسی کن</strong>فایل را در حالت نمایش اسلاید اجرا کن. برای اصلاح، در همان گفت‌وگو شمارهٔ اسلاید و تغییر موردنظرت را بنویس.</div><div lang="en"><strong>Review and refine</strong>Open the deck in Slide Show mode. In the same chat, name the slide number and what you want to change.</div></li>
+</ol>
+<h3 lang="fa">چه کاری می‌خواهی انجام بدهی؟</h3><h3 lang="en">Choose a task and copy the prompt</h3>
+<div class="choices" id="tasks" role="group"></div>
+<div class="code"><div id="prompt" aria-live="polite"></div><button id="copy" aria-live="polite"></button></div>
+<p class="tip" lang="fa">برای تمرین، <a href="Luna.pptx" download>پاورپوینت لونا</a> را دانلود کن، آن را در کدکس پیوست کن و درخواست «بازبینی» را بفرست.</p>
+<p class="tip" lang="en">To try it now, <a href="Luna.pptx" download>download LUNA</a>, attach it in Codex and send the “Review” prompt.</p>
+</section>
 </main><footer><a href="https://github.com/danialhmr">@danialhmr</a><a href="https://science.nasa.gov/moon/moon-phases/">LUNA · NASA Science ↗</a></footer>
 <script>
 const $=id=>document.getElementById(id),ctx=$('moon').getContext('2d'),img=new Image(),n=600
@@ -46,6 +79,29 @@ $('angle').oninput=draw
 function render(i){slide=(i+5)%5;$('slide').src='slide-'+(slide+1)+'.jpg';$('slide').alt=(fa?['جلد لونا','جهت تابش نور','ماه کامل','چهار فاز ماه','پرسش پایانی']:['LUNA cover','Direction of sunlight','Full Moon','Four lunar phases','Final question'])[slide];$('count').textContent='0'+(slide+1)+' / 05';Array.from($('mini').children).forEach((b,k)=>b.setAttribute('aria-current',k===slide))}
 for(let i=0;i<5;i++){let b=document.createElement('button');b.ariaLabel='Slide '+(i+1);b.onclick=()=>render(i);$('mini').append(b)}
 $('prev').onclick=()=>render(slide-1);$('next').onclick=()=>render(slide+1)
-function lang(){document.documentElement.lang=fa?'fa':'en';document.documentElement.dir=fa?'rtl':'ltr';$('lang').textContent=fa?'English':'فارسی';$('prompt').textContent='$presentation-studio '+(fa?'از این فایل یک ارائهٔ فارسی پنج‌اسلایدی با یادداشت سخنران بساز.':'Create a five-slide deck from this file with speaker notes.');$('copy').textContent=fa?'کپی':'Copy';render(slide);draw()}
-$('lang').onclick=()=>{fa=!fa;lang()};$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('prompt').textContent);$('copy').textContent='✓'}catch{window.getSelection().selectAllChildren($('prompt'))}};lang()
+const tasks=[
+[['بدون فایل','برای دانش‌آموزان دبیرستان یک پاورپوینت فارسی ۵ اسلایدی دربارهٔ چرخهٔ آب بساز. زمان ارائه ۵ دقیقه است. از شکل‌های ساده و متن راست‌چین استفاده کن و برای هر اسلاید یادداشت سخنران بنویس.'],['From a topic','Make a five-slide PowerPoint about the water cycle for a five-minute high school lesson. Use simple diagrams and include speaker notes for each slide.']],
+[['از روی فایل','از گزارش پیوست، یک پاورپوینت فارسی ۸ اسلایدی برای جلسهٔ مدیران بساز. اعداد را با منبع تطبیق بده، نمودارها را قابل ویرایش نگه دار و شمارهٔ صفحهٔ منبع را در یادداشت‌ها بنویس.'],['From a file','Turn the attached report into an eight-slide PowerPoint for a management meeting. Verify the numbers, use editable charts and cite source pages in the notes.']],
+[['بازطراحی','پاورپوینت پیوست را با حفظ محتوا، اعداد و یادداشت‌ها بازطراحی کن. تیترها را خواناتر کن و برای متن‌های فارسی چیدمان راست‌به‌چپ را رعایت کن. نسخهٔ جدید را جداگانه ذخیره کن.'],['Redesign','Redesign the attached PowerPoint. Keep its content, figures and notes. Improve heading legibility and preserve right-to-left layout for Persian text. Save a separate copy.']],
+[['مورف و حرکت','در یک نسخهٔ جدا از پاورپوینت پیوست، تغییر بین اسلایدهای ۲ و ۳ را با مورف توضیح بده. عناصر مشترک را هماهنگ کن و پاسخ سؤال پایانی را با کلیک نشان بده. بقیهٔ اسلایدها را تغییر نده.'],['Add motion','In a separate copy of the attached PowerPoint, use Morph between slides 2 and 3 to show what changes. Match shared objects and reveal the answer to the closing question on click. Preserve the other slides.']],
+[['بازبینی','پاورپوینت پیوست را از نظر خوانایی، راست‌چین بودن متن فارسی، هم‌پوشانی عناصر و هدف حرکت‌ها بررسی کن. برای هر ایراد شمارهٔ اسلاید و پیشنهاد اصلاح بده. فایل را تغییر نده.'],['Review','Review the attached deck for readability, Persian RTL layout, overlapping elements and the purpose of each animation. Give slide numbers and suggested fixes. Leave the file unchanged.']]
+]
+let task=0
+function chooseTask(i){
+ task=i
+ const l=fa?0:1
+ $('tasks').ariaLabel=fa?'نوع درخواست':'Task'
+ Array.from($('tasks').children).forEach((b,k)=>{b.textContent=tasks[k][l][0];b.setAttribute('aria-pressed',String(k===task))})
+ const command=document.createElement('bdi');command.dir='ltr';command.textContent='$presentation-studio'
+ $('prompt').replaceChildren(command,'\n'+tasks[i][l][1])
+ $('copy').textContent=fa?'کپی متن':'Copy'
+}
+tasks.forEach((_,i)=>{const b=document.createElement('button');b.onclick=()=>chooseTask(i);$('tasks').append(b)})
+function lang(){document.documentElement.lang=fa?'fa':'en';document.documentElement.dir=fa?'rtl':'ltr';$('lang').textContent=fa?'English':'فارسی';chooseTask(task);render(slide);draw()}
+$('lang').onclick=()=>{fa=!fa;lang()}
+$('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText($('prompt').textContent);$('copy').textContent=fa?'کپی شد ✓':'Copied ✓'}
+ catch{window.getSelection().selectAllChildren($('prompt'));$('copy').textContent=fa?'کپی دستی':'Copy manually'}
+}
+lang()
 </script></body></html>
