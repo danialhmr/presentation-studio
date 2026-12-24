@@ -1,0 +1,53 @@
+{
+  "scenes": [
+    {
+      "slide": 2,
+      "goal": "Compare the two positions before tracing the new direction.",
+      "before": "The cursor is at the first observation.",
+      "after": "The observer can locate the new position and follow the turn.",
+      "transition": {
+        "why": "Keep the same cursor recognizable while it shifts right.",
+        "seconds": 0.85,
+        "pairs": [
+          {
+            "fromId": 2,
+            "toId": 2,
+            "tag": "cursor"
+          }
+        ]
+      },
+      "cues": [
+        {
+          "id": 3,
+          "effect": "fade",
+          "trigger": "click",
+          "seconds": 0.35,
+          "prompt": "Which observation explains the change?",
+          "why": "Reveal the answer after the class responds."
+        },
+        {
+          "id": 4,
+          "effect": "move",
+          "trigger": "after",
+          "seconds": 1.2,
+          "delay": 0.15,
+          "via": [
+            [
+              202,
+              226
+            ],
+            [
+              274,
+              280
+            ],
+            [
+              346,
+              172
+            ]
+          ],
+          "why": "Trace the rise, pullback and second rise."
+        }
+      ]
+    }
+  ]
+}

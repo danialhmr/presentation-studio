@@ -1,0 +1,32 @@
+{
+  "scenes": [
+    {
+      "slide": 2,
+      "goal": "Read the top marker before the explanation and pointer.",
+      "focus": 2,
+      "order": [
+        2,
+        3,
+        4
+      ],
+      "roles": {
+        "2": "focal cursor",
+        "3": "response",
+        "4": "pointer"
+      },
+      "sequences": [
+        {
+          "direction": "down",
+          "ids": [
+            2,
+            3,
+            4
+          ],
+          "equalGap": true
+        }
+      ],
+      "gap": 16,
+      "margin": 24
+    }
+  ]
+}
